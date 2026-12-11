@@ -1,0 +1,8 @@
+{
+  "name": "Cahaya bangsa",
+  "description": "Sistem penjemputan siswa sekolah berbasis pencarian plat nomor kendaraan dengan papan antrean real-time dan panggilan suara otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
